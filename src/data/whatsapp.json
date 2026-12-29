@@ -1,0 +1,13 @@
+{
+  "_comment": "WhatsApp configuration. phoneNumber = country code + number, digits only (no +, spaces or dashes). Example for India: 919812345678. {service} is replaced with the service name.",
+  "phoneNumber": "910000000000",
+  "defaultMessage": "Hello CleanDoro, I would like to know more about your cleaning services.",
+  "serviceMessageTemplate": "Hello CleanDoro, I am interested in your {service} service. Please share more details and pricing.",
+  "pricingMessageTemplate": "Hello CleanDoro, I checked your pricing page and would like an exact quote for my home.",
+  "contactMessageTemplate": "Hello CleanDoro, I would like to book a cleaning service.",
+  "floatingButton": {
+    "enabled": true,
+    "label": "Chat on WhatsApp",
+    "message": "Hello CleanDoro, I would like to book a cleaning service. Please help me with the details."
+  }
+}

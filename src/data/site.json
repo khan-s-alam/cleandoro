@@ -1,0 +1,21 @@
+{
+  "_comment": "Global website + SEO settings. Change siteUrl to your real domain before building for production.",
+  "siteUrl": "https://www.cleandoro.com",
+  "siteName": "CleanDoro",
+  "titleTemplate": "%s | CleanDoro Cleaning Services",
+  "defaultTitle": "CleanDoro – Professional Home & Office Cleaning Services",
+  "defaultDescription": "CleanDoro offers professional home, deep, bathroom, kitchen, sofa, office and water tank cleaning. Transparent pricing and easy booking on WhatsApp.",
+  "defaultOgImage": "/images/brand/og-default.jpg",
+  "locale": "en_IN",
+  "language": "en-IN",
+  "themeColor": "#142C46",
+  "currency": "INR",
+  "navigation": [
+    { "label": "Home", "path": "/" },
+    { "label": "Services", "path": "/services" },
+    { "label": "Pricing", "path": "/pricing" },
+    { "label": "About", "path": "/about" },
+    { "label": "Blog", "path": "/blog" },
+    { "label": "Contact", "path": "/contact" }
+  ]
+}

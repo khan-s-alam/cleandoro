@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Kitchen hygiene illustration">
+<title>Kitchen hygiene illustration</title>
+<defs>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#A9D8C5" opacity=".55"/></pattern>
+<filter id="s" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="800"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#142C46" flood-opacity=".14"/></filter>
+</defs>
+<rect width="1200" height="800" fill="#E9F6F1"/>
+<rect x="72" y="64" width="360" height="336" fill="url(#d)"/>
+<rect x="792" y="440.00000000000006" width="336.00000000000006" height="288" fill="url(#d)"/>
+<circle cx="640" cy="400" r="288" fill="#D3EDE3"/>
+<circle cx="240" cy="624" r="26" fill="none" stroke="#fff" stroke-width="6"/>
+<circle cx="324" cy="544" r="12" fill="#fff" opacity=".9"/>
+<circle cx="996" cy="160" r="20" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="936" cy="240" r="9" fill="#fff"/>
+<g filter="url(#s)"><rect x="450" y="250" width="300" height="300" rx="56" fill="#fff"/></g>
+<g transform="translate(504 304) scale(8)" fill="none" stroke="#142C46" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20" />
+  <path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" />
+  <path d="m4 8 16-4" />
+  <path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8" /></g>
+<g filter="url(#s)"><circle cx="750" cy="260" r="62" fill="#8CC21A"/></g>
+<g transform="translate(716 226) scale(2.8333)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" />
+  <path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></g>
+<rect x="410" y="575" width="150" height="14" rx="7" fill="#8CC21A" opacity=".85"/>
+<rect x="570" y="575" width="70" height="14" rx="7" fill="#142C46" opacity=".15"/>
+</svg>

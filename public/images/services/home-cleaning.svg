@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Home cleaning illustration">
+<title>Home cleaning illustration</title>
+<defs>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#C9DFA0" opacity=".55"/></pattern>
+<filter id="s" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="800"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#142C46" flood-opacity=".14"/></filter>
+</defs>
+<rect width="1200" height="800" fill="#F1F7E6"/>
+<rect x="72" y="64" width="360" height="336" fill="url(#d)"/>
+<rect x="792" y="440.00000000000006" width="336.00000000000006" height="288" fill="url(#d)"/>
+<circle cx="640" cy="400" r="288" fill="#E2EFC9"/>
+<circle cx="240" cy="624" r="26" fill="none" stroke="#fff" stroke-width="6"/>
+<circle cx="324" cy="544" r="12" fill="#fff" opacity=".9"/>
+<circle cx="996" cy="160" r="20" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="936" cy="240" r="9" fill="#fff"/>
+<g filter="url(#s)"><rect x="450" y="250" width="300" height="300" rx="56" fill="#fff"/></g>
+<g transform="translate(504 304) scale(8)" fill="none" stroke="#142C46" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+  <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></g>
+<g filter="url(#s)"><circle cx="750" cy="260" r="62" fill="#8CC21A"/></g>
+<g transform="translate(716 226) scale(2.8333)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" /></g>
+<rect x="410" y="575" width="150" height="14" rx="7" fill="#8CC21A" opacity=".85"/>
+<rect x="570" y="575" width="70" height="14" rx="7" fill="#142C46" opacity=".15"/>
+</svg>

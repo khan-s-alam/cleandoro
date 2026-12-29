@@ -1,0 +1,35 @@
+{
+  "_comment": "Central business information. Values marked PLACEHOLDER must be replaced with your real details.",
+  "name": "CleanDoro",
+  "legalName": "CleanDoro Cleaning Services",
+  "tagline": "Professional Cleaning Services",
+  "shortPitch": "Trained cleaning professionals for homes, kitchens, bathrooms, sofas, offices and water tanks. Simple pricing, easy WhatsApp booking.",
+  "phone": "+91 00000 00000",
+  "email": "hello@cleandoro.com",
+  "address": {
+    "street": "",
+    "locality": "Your City",
+    "region": "Your State",
+    "postalCode": "",
+    "country": "IN"
+  },
+  "geo": { "latitude": null, "longitude": null },
+  "openingHours": {
+    "label": "Monday – Sunday, 8:00 AM – 8:00 PM",
+    "schema": ["Mo-Su 08:00-20:00"]
+  },
+  "foundedYear": 2026,
+  "priceRange": "₹₹",
+  "serviceAreas": {
+    "city": "Your City",
+    "intro": "We currently serve homes and offices across the city and nearby areas. Message us on WhatsApp to confirm availability at your address.",
+    "areas": ["City Centre", "North Zone", "South Zone", "East Zone", "West Zone", "Nearby Suburbs"]
+  },
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "youtube": "",
+    "linkedin": ""
+  },
+  "googleBusinessProfileUrl": ""
+}

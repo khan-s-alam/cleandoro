@@ -1,0 +1,173 @@
+[
+  {
+    "id": "home-cleaning",
+    "icon": "Home",
+    "image": "/images/services/home-cleaning.svg",
+    "imageAlt": "CleanDoro professional cleaning a living room",
+    "shortDescription": "Routine dusting, mopping and tidying that keeps your home fresh, healthy and guest-ready every week.",
+    "overview": "Our home cleaning service is designed for busy families who want a consistently clean home without spending their weekends on chores. A trained CleanDoro team covers every room with a structured checklist, so nothing gets missed.",
+    "includes": [
+      "Dusting of furniture, shelves and décor",
+      "Sweeping and wet mopping of all floors",
+      "Wiping of switchboards, door handles and mirrors",
+      "Kitchen counter and sink wipe-down",
+      "Bathroom quick clean and disinfection",
+      "Trash removal and tidy-up"
+    ],
+    "idealFor": ["Weekly or fortnightly upkeep", "Working professionals", "Homes with kids and pets"],
+    "duration": "2 – 4 hours",
+    "faqs": [
+      { "question": "Do I need to provide cleaning materials?", "answer": "No. Our team brings professional cleaning products and equipment. If you prefer specific products, just let us know on WhatsApp." },
+      { "question": "Can I book a recurring weekly clean?", "answer": "Yes. Message us on WhatsApp with your preferred day and time, and we will set up a recurring schedule." }
+    ]
+  },
+  {
+    "id": "deep-home-cleaning",
+    "icon": "Sparkles",
+    "image": "/images/services/deep-home-cleaning.svg",
+    "imageAlt": "Deep cleaning of a home with professional equipment",
+    "shortDescription": "Intensive top-to-bottom cleaning that removes built-up dust, grease and stains from every corner of your home.",
+    "overview": "Deep cleaning goes far beyond regular upkeep. Using professional machines and surface-safe chemicals, we clean the places that usually get skipped: behind furniture, inside cabinets, window tracks, fans, grills and more. Perfect before moving in, after renovation or before festivals.",
+    "includes": [
+      "Machine scrubbing of floors",
+      "Cleaning of fans, lights and switchboards",
+      "Window glass, grills and track cleaning",
+      "Kitchen degreasing including tiles and chimney exterior",
+      "Bathroom descaling and stain removal",
+      "Inside and outside cleaning of empty cabinets",
+      "Balcony cleaning",
+      "Furniture vacuuming and wipe-down"
+    ],
+    "idealFor": ["Move-in / move-out", "Post-renovation", "Festival preparation", "Once every 3 – 6 months"],
+    "duration": "5 – 9 hours",
+    "faqs": [
+      { "question": "How long does a deep clean take?", "answer": "Most 2 BHK homes take 6 – 8 hours with a team of 2 – 3 professionals. We will confirm the timing when you book." },
+      { "question": "Should the home be empty?", "answer": "Not necessarily. Empty homes are faster to clean, but we regularly deep clean occupied homes too." }
+    ]
+  },
+  {
+    "id": "bathroom-cleaning",
+    "icon": "Bath",
+    "image": "/images/services/bathroom-cleaning.svg",
+    "imageAlt": "Sparkling clean bathroom after professional cleaning",
+    "shortDescription": "Removal of hard-water stains, soap scum and grime from tiles, fittings and fixtures, finished with disinfection.",
+    "overview": "Bathrooms collect hard-water deposits, soap scum and bacteria faster than any other room. Our bathroom cleaning uses descaling agents and scrubbing machines to restore shine to tiles, taps and fittings, and leaves the space hygienically disinfected.",
+    "includes": [
+      "Wall and floor tile scrubbing",
+      "Hard-water stain and scale removal",
+      "Toilet, washbasin and shower area deep clean",
+      "Taps, fittings and mirror polishing",
+      "Exhaust fan and window cleaning",
+      "Final disinfection"
+    ],
+    "idealFor": ["Stubborn hard-water stains", "Monthly hygiene clean", "Before guests arrive"],
+    "duration": "1 – 2 hours per bathroom",
+    "faqs": [
+      { "question": "Can you remove old yellow stains?", "answer": "In most cases, yes. Very old stains on damaged surfaces may only lighten, and we will tell you honestly before we start." }
+    ]
+  },
+  {
+    "id": "kitchen-cleaning",
+    "icon": "CookingPot",
+    "image": "/images/services/kitchen-cleaning.svg",
+    "imageAlt": "Clean kitchen counter and cabinets after degreasing",
+    "shortDescription": "Degreasing of tiles, counters, cabinets and appliances exteriors for a hygienic, odour-free kitchen.",
+    "overview": "Everyday cooking leaves a sticky layer of oil and smoke on kitchen surfaces. Our kitchen cleaning uses food-safe degreasers to cut through grease on tiles, slabs, cabinets and appliance exteriors, leaving a kitchen that is genuinely clean and safe to cook in.",
+    "includes": [
+      "Wall tile and backsplash degreasing",
+      "Counter, slab and sink scrubbing",
+      "Cabinet exterior (and interior if empty) cleaning",
+      "Chimney and hob exterior cleaning",
+      "Appliance exterior wipe-down",
+      "Floor scrubbing and mopping"
+    ],
+    "idealFor": ["Oily tiles and cabinets", "Pre-festival cleaning", "New home move-in"],
+    "duration": "3 – 5 hours",
+    "faqs": [
+      { "question": "Are your cleaning products safe for food areas?", "answer": "Yes. We use food-safe degreasers on cooking surfaces and rinse them thoroughly." }
+    ]
+  },
+  {
+    "id": "sofa-cleaning",
+    "icon": "Sofa",
+    "image": "/images/services/sofa-cleaning.svg",
+    "imageAlt": "Fabric sofa being shampoo cleaned",
+    "shortDescription": "Dry vacuuming and wet shampooing that lifts dust, stains and odours from fabric sofas and cushions.",
+    "overview": "Sofas trap dust mites, food spills and odours deep inside the fabric. Our sofa cleaning combines powerful vacuuming with fabric-safe shampoo and extraction, refreshing your furniture without damaging it.",
+    "includes": [
+      "Dry vacuuming of seats, backs and cushions",
+      "Fabric-safe shampoo cleaning",
+      "Spot treatment of visible stains",
+      "Wet extraction to remove dirt and moisture",
+      "Deodorising finish"
+    ],
+    "idealFor": ["Fabric sofas and dining chairs", "Homes with pets", "Allergy-sensitive families"],
+    "duration": "1 – 2 hours",
+    "faqs": [
+      { "question": "How long does the sofa take to dry?", "answer": "Usually 4 – 6 hours depending on fabric and ventilation. Keeping a fan on helps it dry faster." },
+      { "question": "Do you clean leather sofas?", "answer": "Yes, leather is cleaned with a separate, leather-safe process. Share a photo on WhatsApp for an exact quote." }
+    ]
+  },
+  {
+    "id": "office-cleaning",
+    "icon": "Building2",
+    "image": "/images/services/office-cleaning.svg",
+    "imageAlt": "Clean modern office workspace",
+    "shortDescription": "Reliable cleaning for offices, clinics, studios and shops, scheduled around your working hours.",
+    "overview": "A clean workplace improves productivity and makes a strong impression on clients. We offer one-time and recurring office cleaning for small and mid-sized workspaces, scheduled early morning, late evening or on weekends to avoid disrupting your team.",
+    "includes": [
+      "Workstation and desk cleaning",
+      "Floor vacuuming, scrubbing and mopping",
+      "Washroom cleaning and disinfection",
+      "Pantry and kitchenette cleaning",
+      "Glass partition and door cleaning",
+      "Trash collection and disposal"
+    ],
+    "idealFor": ["Offices and co-working spaces", "Clinics and studios", "Retail shops"],
+    "duration": "Based on area",
+    "faqs": [
+      { "question": "Do you offer monthly contracts?", "answer": "Yes. Share your office size and frequency on WhatsApp and we will send a custom monthly quote." }
+    ]
+  },
+  {
+    "id": "full-house-cleaning",
+    "icon": "House",
+    "image": "/images/services/full-house-cleaning.svg",
+    "imageAlt": "Fully cleaned family home",
+    "shortDescription": "Our complete package: deep cleaning of every room plus kitchen, bathrooms and sofa in a single visit.",
+    "overview": "Full house cleaning combines our deep home cleaning, kitchen cleaning, bathroom cleaning and sofa cleaning into one well-planned visit. It is the most convenient and cost-effective way to reset your entire home.",
+    "includes": [
+      "Deep cleaning of all rooms and balconies",
+      "Complete kitchen degreasing",
+      "All bathrooms descaled and disinfected",
+      "Sofa shampoo cleaning (up to 5 seats)",
+      "Fans, lights, windows and grills",
+      "Final inspection walkthrough with you"
+    ],
+    "idealFor": ["Moving into a new home", "Annual deep reset", "Before special occasions"],
+    "duration": "1 full day",
+    "faqs": [
+      { "question": "How many people come for a full house clean?", "answer": "Typically a team of 3 – 4 professionals, depending on the size of your home." }
+    ]
+  },
+  {
+    "id": "water-tank-cleaning",
+    "icon": "Droplets",
+    "image": "/images/services/water-tank-cleaning.svg",
+    "imageAlt": "Overhead water tank being cleaned",
+    "shortDescription": "Draining, sludge removal, scrubbing and disinfection of overhead and underground water tanks.",
+    "overview": "Water tanks collect sludge, algae and bacteria over time, which can affect the water your family uses every day. Our tank cleaning follows a structured process of draining, sludge removal, scrubbing, disinfection and rinsing.",
+    "includes": [
+      "Draining of remaining water",
+      "Sludge and sediment removal",
+      "Wall and floor scrubbing",
+      "Anti-bacterial disinfection",
+      "Rinsing and final inspection"
+    ],
+    "idealFor": ["Overhead plastic tanks", "Underground sumps", "Every 6 months"],
+    "duration": "1 – 3 hours",
+    "faqs": [
+      { "question": "How often should a water tank be cleaned?", "answer": "We recommend cleaning water tanks at least every six months, or sooner if you notice odour or discolouration." }
+    ]
+  }
+]

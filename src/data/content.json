@@ -1,0 +1,45 @@
+{
+  "_comment": "Editable marketing copy used on the home and about pages.",
+  "hero": {
+    "eyebrow": "Professional cleaning services",
+    "title": "A spotless home, without lifting a finger.",
+    "subtitle": "CleanDoro sends trained cleaning professionals with the right tools and products to your door. Transparent starting prices, and booking takes one WhatsApp message.",
+    "primaryCta": "Book on WhatsApp",
+    "secondaryCta": "Explore services",
+    "highlights": ["Trained professionals", "Equipment & products included", "Clear, upfront pricing"]
+  },
+  "whyChoose": [
+    { "icon": "ShieldCheck", "title": "Trained & trusted team", "text": "Our cleaners follow a structured checklist and are trained in safe, surface-appropriate cleaning methods." },
+    { "icon": "BadgeIndianRupee", "title": "Transparent pricing", "text": "Starting prices are published openly, and your exact quote is confirmed on WhatsApp before we arrive." },
+    { "icon": "Wrench", "title": "Professional equipment", "text": "Scrubbing machines, vacuums and quality products come with us. You do not need to arrange anything." },
+    { "icon": "Leaf", "title": "Safe for your home", "text": "We choose products suited to each surface and handle them carefully around children and pets." },
+    { "icon": "CalendarClock", "title": "Flexible scheduling", "text": "Pick a slot that suits you, including weekends. Rescheduling is just a message away." },
+    { "icon": "MessageCircleHeart", "title": "Quick WhatsApp support", "text": "Ask questions, share photos, get quotes and book, all in one WhatsApp chat." }
+  ],
+  "howItWorks": [
+    { "icon": "MessageCircle", "title": "Message us on WhatsApp", "text": "Tap any WhatsApp button and tell us which service you need." },
+    { "icon": "ClipboardCheck", "title": "Get a clear quote", "text": "Share your home size or a few photos. We confirm the exact price upfront." },
+    { "icon": "CalendarCheck", "title": "Pick your slot", "text": "Choose a date and time. We confirm the booking on WhatsApp." },
+    { "icon": "Sparkles", "title": "Relax, we clean", "text": "Our team arrives equipped and leaves your space spotless. Pay after the service." }
+  ],
+  "about": {
+    "title": "Cleaning done properly, by people who care.",
+    "intro": "CleanDoro was started with a simple idea: professional cleaning should be easy to book, honestly priced and consistently good.",
+    "story": [
+      "Finding a reliable cleaning service often means unclear prices, missed details and long follow-ups. We built CleanDoro to change that. Every service follows a defined checklist, every price is published upfront, and every booking happens in one simple WhatsApp conversation.",
+      "Our team is trained to treat your home or office with care: using the right products for each surface, respecting your space and time, and walking you through the result before we leave."
+    ],
+    "mission": "To make professional cleaning simple, transparent and dependable for every home and workplace we serve.",
+    "values": [
+      { "icon": "BadgeCheck", "title": "Quality first", "text": "We follow detailed checklists so the result is consistent every time." },
+      { "icon": "Eye", "title": "Honest & transparent", "text": "Clear pricing, no hidden charges, and honest advice on what cleaning can achieve." },
+      { "icon": "HeartHandshake", "title": "Respect for your space", "text": "Our team is courteous, punctual and careful with your belongings." },
+      { "icon": "Leaf", "title": "Responsible cleaning", "text": "We use products thoughtfully and avoid waste wherever we can." }
+    ]
+  },
+  "pricingNotes": [
+    "All prices are starting prices in Indian Rupees (₹) and include cleaning products and equipment.",
+    "The final price depends on the size, condition and accessibility of the space, and is confirmed on WhatsApp before the visit.",
+    "Payment is collected after the service is completed. No advance online payment is required."
+  ]
+}

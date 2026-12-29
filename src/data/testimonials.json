@@ -1,0 +1,8 @@
+{
+  "_comment": "IMPORTANT: These are SAMPLE testimonials for layout only (isSample: true). Replace them with genuine customer reviews and set isSample to false. Sample reviews are never added to structured data.",
+  "items": [
+    { "id": "t1", "name": "Sample Customer", "location": "City Centre", "service": "Deep Home Cleaning", "rating": 5, "quote": "This is a sample review. Real customer feedback about our deep cleaning service will appear here once available.", "isSample": true },
+    { "id": "t2", "name": "Sample Customer", "location": "North Zone", "service": "Bathroom Cleaning", "rating": 5, "quote": "This is a sample review. Real customer feedback about our bathroom cleaning service will appear here once available.", "isSample": true },
+    { "id": "t3", "name": "Sample Customer", "location": "South Zone", "service": "Office Cleaning", "rating": 5, "quote": "This is a sample review. Real customer feedback about our office cleaning service will appear here once available.", "isSample": true }
+  ]
+}

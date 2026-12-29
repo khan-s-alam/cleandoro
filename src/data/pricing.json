@@ -1,0 +1,102 @@
+[
+  {
+    "id": "home-cleaning",
+    "name": "Home Cleaning",
+    "startingPrice": 999,
+    "priceUnit": "per visit",
+    "description": "Regular home cleaning for a fresh, tidy living space",
+    "isActive": true,
+    "variants": [
+      { "label": "1 BHK", "price": 999 },
+      { "label": "2 BHK", "price": 1499 },
+      { "label": "3 BHK", "price": 1999 }
+    ]
+  },
+  {
+    "id": "deep-home-cleaning",
+    "name": "Deep Home Cleaning",
+    "startingPrice": 2999,
+    "priceUnit": "per home",
+    "description": "Intensive top-to-bottom cleaning of every corner",
+    "isActive": true,
+    "isPopular": true,
+    "variants": [
+      { "label": "1 BHK", "price": 2999 },
+      { "label": "2 BHK", "price": 3999 },
+      { "label": "3 BHK", "price": 4999 }
+    ]
+  },
+  {
+    "id": "bathroom-cleaning",
+    "name": "Bathroom Cleaning",
+    "startingPrice": 499,
+    "priceUnit": "per bathroom",
+    "description": "Professional bathroom cleaning service",
+    "isActive": true,
+    "variants": [
+      { "label": "1 Bathroom", "price": 499 },
+      { "label": "2 Bathrooms", "price": 899 },
+      { "label": "3 Bathrooms", "price": 1299 }
+    ]
+  },
+  {
+    "id": "kitchen-cleaning",
+    "name": "Kitchen Cleaning",
+    "startingPrice": 1199,
+    "priceUnit": "per kitchen",
+    "description": "Degreasing and deep cleaning of your kitchen",
+    "isActive": true,
+    "variants": [
+      { "label": "Empty kitchen", "price": 1199 },
+      { "label": "Occupied kitchen", "price": 1499 }
+    ]
+  },
+  {
+    "id": "sofa-cleaning",
+    "name": "Sofa Cleaning",
+    "startingPrice": 599,
+    "priceUnit": "for 3 seats",
+    "description": "Shampoo and vacuum cleaning for fabric sofas",
+    "isActive": true,
+    "variants": [
+      { "label": "3 seats", "price": 599 },
+      { "label": "5 seats", "price": 899 },
+      { "label": "7 seats", "price": 1199 }
+    ]
+  },
+  {
+    "id": "office-cleaning",
+    "name": "Office Cleaning",
+    "startingPrice": 2499,
+    "priceUnit": "per visit (up to 1,000 sq ft)",
+    "description": "Professional cleaning for offices and workspaces",
+    "isActive": true,
+    "variants": []
+  },
+  {
+    "id": "full-house-cleaning",
+    "name": "Full House Cleaning",
+    "startingPrice": 4499,
+    "priceUnit": "per home",
+    "description": "Complete house cleaning including kitchen, bathrooms and sofa",
+    "isActive": true,
+    "variants": [
+      { "label": "2 BHK", "price": 4499 },
+      { "label": "3 BHK", "price": 5999 },
+      { "label": "4 BHK / Villa", "price": 7999 }
+    ]
+  },
+  {
+    "id": "water-tank-cleaning",
+    "name": "Water Tank Cleaning",
+    "startingPrice": 799,
+    "priceUnit": "per tank (up to 1,000 L)",
+    "description": "Hygienic water tank cleaning and disinfection",
+    "isActive": true,
+    "variants": [
+      { "label": "Up to 1,000 L", "price": 799 },
+      { "label": "1,000 – 2,000 L", "price": 1199 },
+      { "label": "Underground sump", "price": 1999 }
+    ]
+  }
+]

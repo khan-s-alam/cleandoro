@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Bathroom tile cleaning illustration">
+<title>Bathroom tile cleaning illustration</title>
+<defs>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#B5D0EA" opacity=".55"/></pattern>
+<filter id="s" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="800"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#142C46" flood-opacity=".14"/></filter>
+</defs>
+<rect width="1200" height="800" fill="#EAF3FB"/>
+<rect x="72" y="64" width="360" height="336" fill="url(#d)"/>
+<rect x="792" y="440.00000000000006" width="336.00000000000006" height="288" fill="url(#d)"/>
+<circle cx="640" cy="400" r="288" fill="#D6E7F6"/>
+<circle cx="240" cy="624" r="26" fill="none" stroke="#fff" stroke-width="6"/>
+<circle cx="324" cy="544" r="12" fill="#fff" opacity=".9"/>
+<circle cx="996" cy="160" r="20" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="936" cy="240" r="9" fill="#fff"/>
+<g filter="url(#s)"><rect x="450" y="250" width="300" height="300" rx="56" fill="#fff"/></g>
+<g transform="translate(504 304) scale(8)" fill="none" stroke="#142C46" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 2.5 2.5" />
+  <path d="M13.5 6.5a4.95 4.95 0 0 0-7 7" />
+  <path d="M15 5 5 15" />
+  <path d="M14 17v.01" />
+  <path d="M10 16v.01" />
+  <path d="M13 13v.01" />
+  <path d="M16 10v.01" />
+  <path d="M11 20v.01" />
+  <path d="M17 14v.01" />
+  <path d="M20 11v.01" /></g>
+<g filter="url(#s)"><circle cx="750" cy="260" r="62" fill="#8CC21A"/></g>
+<g transform="translate(716 226) scale(2.8333)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" />
+  <path d="M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" /></g>
+<rect x="410" y="575" width="150" height="14" rx="7" fill="#8CC21A" opacity=".85"/>
+<rect x="570" y="575" width="70" height="14" rx="7" fill="#142C46" opacity=".15"/>
+</svg>
