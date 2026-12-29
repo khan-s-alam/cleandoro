@@ -1,28 +1,29 @@
 # CleanDoro – Website
 
 Professional, SEO-ready website for **CleanDoro Cleaning Services**.
-Static React + Vite + Tailwind CSS site. WhatsApp is the only enquiry / booking channel.
-No backend, no database, no login, so it runs on **Hostinger Premium Shared Hosting** as plain files.
+React + Vite + Tailwind CSS frontend with a **Node.js + Express + MySQL Blog Management System** (admin login, categories, subcategories, TipTap rich editor, SEO options). WhatsApp is the enquiry / booking channel for services.
 
 | Doc | What's inside |
 | --- | --- |
-| [docs/CONTENT-GUIDE.md](docs/CONTENT-GUIDE.md) | Change prices, add/disable services, update WhatsApp number, publish blogs, edit business info |
-| [docs/DEPLOYMENT-HOSTINGER.md](docs/DEPLOYMENT-HOSTINGER.md) | Step-by-step deployment to Hostinger + go-live checklist |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How it works, folder structure, SEO approach, future upgrade path |
+| [docs/BLOG-CMS-SETUP.md](docs/BLOG-CMS-SETUP.md) | **Local & production server setup** for React + Express API + MySQL + Blog Admin |
+| [docs/CONTENT-GUIDE.md](docs/CONTENT-GUIDE.md) | Change prices, add/disable services, update WhatsApp number, edit business info |
+| [docs/DEPLOYMENT-HOSTINGER.md](docs/DEPLOYMENT-HOSTINGER.md) | Static-only deployment guide (legacy) + go-live checklist |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How it works, folder structure, SEO approach |
 
 ## Quick start
 
-Requires **Node.js 20.19+ or 22.12+** on your computer (not on the server).
+Requires **Node.js 20.19+ or 22.12+** and **MySQL** (e.g., XAMPP).
 
 ```bash
 npm install          # once
-npm run dev          # local development at http://localhost:5173
-npm run validate     # check JSON / blog files for mistakes
-npm run build        # production build -> dist/
-npm run preview      # test dist/ locally exactly like Hostinger serves it
+npm run db:setup     # once: creates MySQL DB, tables, admin user & imports static blogs
+npm run dev:all      # starts Express API (:3001) + React/Vite (:5173) together
+npm run validate     # check JSON / content files for mistakes
+npm run build        # production frontend build -> dist/
+npm run preview      # test dist/ locally
 ```
 
-Upload the **contents** of `dist/` into `public_html` on Hostinger. Done.
+> **Note:** Running only `npm run dev` starts just the React frontend and will show `502` / `ECONNREFUSED` on `/api/*` unless `npm run dev:api` is also running. Use `npm run dev:all` to start both. See [docs/BLOG-CMS-SETUP.md](docs/BLOG-CMS-SETUP.md) for full local and server deployment instructions (Nginx + PM2 + MySQL).
 
 ## Before going live (must do)
 

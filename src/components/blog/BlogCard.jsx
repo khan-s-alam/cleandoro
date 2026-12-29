@@ -25,7 +25,10 @@ export default function BlogCard({ post, delay = 0, featured = false }) {
         />
       </div>
       <div className={cn('flex flex-1 flex-col p-6', featured && 'lg:justify-center lg:p-10')}>
-        <p className="text-xs font-semibold tracking-wider text-lime-700 uppercase">{post.category}</p>
+        <p className="text-xs font-semibold tracking-wider text-lime-700 uppercase">
+          {post.category}
+          {post.subcategory ? ` · ${post.subcategory}` : ''}
+        </p>
         <h3 className={cn('mt-2 leading-snug', featured ? 'text-2xl sm:text-3xl' : 'text-xl')}>
           <Link to={post.path} className="after:absolute after:inset-0 hover:text-sky-600">{post.title}</Link>
         </h3>

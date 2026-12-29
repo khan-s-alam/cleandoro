@@ -1,12 +1,13 @@
+import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, CalendarDays, Clock, UserRound } from 'lucide-react';
+import { ArrowLeft, CalendarDays, Clock, Loader2, UserRound } from 'lucide-react';
 import Seo from '../components/seo/Seo';
 import Breadcrumbs from '../components/ui/Breadcrumbs';
 import BlogCard from '../components/blog/BlogCard';
 import WhatsAppButton from '../components/ui/WhatsAppButton';
 import CtaBanner from '../components/ui/CtaBanner';
 import NotFoundPage from './NotFoundPage';
-import { getPostBySlug, getRelatedPosts } from '../services/blog';
+import { fetchBlogPostBySlug, getPostBySlug, getRelatedPosts } from '../services/blog';
 import { getServices } from '../services/catalog';
 import { messages } from '../services/whatsapp';
 import { formatDate } from '../utils/format';
@@ -14,26 +15,59 @@ import { blogPostingSchema, breadcrumbSchema } from '../utils/seo';
 
 export default function BlogPostPage() {
   const { slug } = useParams();
-  const post = getPostBySlug(slug);
-  if (!post) return <NotFoundPage />;
+  const initialStatic = getPostBySlug(slug);
+  const [post, setPost] = useState(initialStatic);
+  const [related, setRelated] = useState(() => (initialStatic ? getRelatedPosts(initialStatic) : []));
+  const [loading, setLoading] = useState(true);
+  const [notFound, setNotFound] = useState(false);
 
-  const related = getRelatedPosts(post);
+  useEffect(() => {
+    setLoading(true);
+    setNotFound(false);
+    fetchBlogPostBySlug(slug)
+      .then((res) => {
+        setPost(res.post);
+        setRelated(res.related || []);
+      })
+      .catch((err) => {
+        if (err.status === 404) {
+          setPost(null);
+          setNotFound(true);
+        }
+      })
+      .finally(() => setLoading(false));
+  }, [slug]);
+
+  if (loading && !post) {
+    return (
+      <div className="flex min-h-[50vh] items-center justify-center text-navy-600">
+        <Loader2 className="mr-2 h-5 w-5 animate-spin text-lime-600" />
+        Loading article…
+      </div>
+    );
+  }
+
+  if (notFound || !post) return <NotFoundPage />;
+
   const services = getServices().slice(0, 5);
-  const toc = post.headings.filter((h) => h.depth === 2);
+  const toc = (post.headings || []).filter((h) => h.depth === 2);
   const crumbs = [
     { label: 'Home', path: '/' },
     { label: 'Blog', path: '/blog' },
     { label: post.title, path: post.path },
   ];
 
+  const seoImage = post.seo?.ogImage || (post.image && !post.image.endsWith('.svg') ? post.image : undefined);
+
   return (
     <>
       <Seo
-        title={post.title}
-        description={post.description}
-        path={post.path}
+        title={post.seo?.title || post.title}
+        description={post.seo?.description || post.description}
+        path={post.seo?.canonicalUrl || post.path}
         type="article"
-        image={post.image.endsWith('.svg') ? undefined : post.image}
+        noindex={Boolean(post.seo?.noindex)}
+        image={seoImage}
         publishedTime={post.date}
         modifiedTime={post.updated}
         schema={[blogPostingSchema(post), breadcrumbSchema(crumbs)]}
@@ -44,7 +78,10 @@ export default function BlogPostPage() {
           <div className="container-page max-w-6xl py-12 sm:py-16">
             <Breadcrumbs items={crumbs} />
             <div className="mt-8 max-w-3xl animate-fade-up">
-              <p className="text-sm font-semibold tracking-wider text-lime-700 uppercase">{post.category}</p>
+              <p className="text-sm font-semibold tracking-wider text-lime-700 uppercase">
+                {post.category}
+                {post.subcategory ? ` › ${post.subcategory}` : ''}
+              </p>
               <h1 className="mt-3 text-4xl leading-[1.12] sm:text-5xl">{post.title}</h1>
               <p className="mt-5 text-lg leading-relaxed text-navy-600">{post.description}</p>
               <div className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm text-navy-600">
@@ -56,14 +93,16 @@ export default function BlogPostPage() {
           </div>
         </header>
 
-        <div className="container-page max-w-6xl">
-          <img src={post.image} alt={post.imageAlt} width="1200" height="800" fetchPriority="high" className="mt-10 aspect-[2/1] w-full rounded-3xl object-cover shadow-soft" />
-        </div>
+        {post.image && (
+          <div className="container-page max-w-6xl">
+            <img src={post.image} alt={post.imageAlt} width="1200" height="800" fetchPriority="high" className="mt-10 aspect-[2/1] w-full rounded-3xl object-cover shadow-soft" />
+          </div>
+        )}
 
         <div className="container-page grid max-w-6xl gap-12 py-12 lg:grid-cols-12 lg:py-16">
           <div className="lg:col-span-8">
             <div className="prose-content" dangerouslySetInnerHTML={{ __html: post.html }} />
-            {post.tags.length > 0 && (
+            {post.tags?.length > 0 && (
               <ul className="mt-10 flex flex-wrap gap-2" aria-label="Tags">
                 {post.tags.map((t) => <li key={t} className="rounded-full bg-navy-50 px-3 py-1 text-sm text-navy-600">#{t}</li>)}
               </ul>

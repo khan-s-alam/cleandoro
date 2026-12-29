@@ -59,7 +59,7 @@ fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemap);
 // robots.txt
 fs.writeFileSync(
   path.join(distDir, 'robots.txt'),
-  `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\nDisallow: /admin\n\nSitemap: ${siteUrl}/sitemap.xml\n`,
 );
 
 fs.rmSync(ssrDir, { recursive: true, force: true });

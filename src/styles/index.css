@@ -133,3 +133,35 @@
 .prose-content td { @apply border-t border-navy-100 px-4 py-3; }
 .prose-content hr { @apply my-10 border-navy-100; }
 .prose-content img { @apply rounded-xl; }
+
+/* TipTap editor canvas */
+.tiptap-editor .ProseMirror {
+  min-height: 420px;
+  outline: none;
+  padding: 1.5rem;
+}
+.tiptap-editor .ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #6a87aa;
+  pointer-events: none;
+  height: 0;
+}
+.tiptap-editor .ProseMirror table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+.tiptap-editor .ProseMirror th,
+.tiptap-editor .ProseMirror td {
+  border: 1px solid #c6d4e4;
+  padding: 0.5rem 0.75rem;
+  vertical-align: top;
+}
+.tiptap-editor .ProseMirror th {
+  background-color: #f2f6fa;
+  font-weight: 600;
+}
+.tiptap-editor .ProseMirror .selectedCell {
+  background-color: #eef6fc;
+}

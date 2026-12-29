@@ -8,6 +8,18 @@ export default defineConfig({
   // If you deploy into a sub-folder (e.g. example.com/site/), change base to '/site/'.
   base: '/',
   plugins: [markdown(), react(), tailwindcss()],
+  server: {
+    proxy: {
+      '/api': {
+        target: 'http://localhost:3001',
+        changeOrigin: true,
+      },
+      '/uploads': {
+        target: 'http://localhost:3001',
+        changeOrigin: true,
+      },
+    },
+  },
   build: {
     outDir: 'dist',
     assetsDir: 'assets',

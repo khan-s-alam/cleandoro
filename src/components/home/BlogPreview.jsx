@@ -1,11 +1,25 @@
+import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import SectionHeading from '../ui/SectionHeading';
 import BlogCard from '../blog/BlogCard';
 import Button from '../ui/Button';
-import { getPosts } from '../../services/blog';
+import { fetchBlogPosts, getPosts } from '../../services/blog';
 
 export default function BlogPreview() {
-  const posts = getPosts().slice(0, 3);
+  const [posts, setPosts] = useState(() => getPosts().slice(0, 3));
+
+  useEffect(() => {
+    fetchBlogPosts({ limit: 3 })
+      .then((res) => {
+        if (Array.isArray(res.posts)) {
+          setPosts(res.posts);
+        }
+      })
+      .catch(() => {
+        // Keep fallback static preview if API is offline
+      });
+  }, []);
+
   if (!posts.length) return null;
   return (
     <section className="section bg-navy-50/50">
