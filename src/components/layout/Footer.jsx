@@ -87,6 +87,24 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-page flex flex-col gap-3 py-6 text-sm text-navy-400 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} {business.legalName}. All rights reserved.</p>
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span>Created by</span>
+            <a
+              href="https://github.com/khan-s-alam"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-navy-200 transition-colors hover:text-lime-400"
+            >
+              Khan S. Alam (GitHub)
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href="mailto:info@e-next.in"
+              className="font-medium text-navy-200 transition-colors hover:text-lime-400"
+            >
+              info@e-next.in
+            </a>
+          </p>
           <p>Bookings and enquiries via WhatsApp only. No online payments.</p>
         </div>
       </div>
